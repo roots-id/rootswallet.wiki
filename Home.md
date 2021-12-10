@@ -1,0 +1,2 @@
+# Recent Activities
+20211210 - The rootsWallet development team met today to kickoff our post-catalyst-fund7-proposal-building activities.  We have an important meeting next Wednesday.  We're closer than ever to coding and couldn't be happier :)
