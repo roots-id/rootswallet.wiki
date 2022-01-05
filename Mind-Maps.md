@@ -1,4 +1,4 @@
-# Mind Maps (continually in progress)
+# In progress
 Reach out with changes/suggestions
 
 ## SSI General
