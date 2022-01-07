@@ -6,7 +6,7 @@
 
 This is an implementation proposal for RootsWallet, inspired on the ToIP layer model and Aries Interoperability Profiles.  
 
-Note: Aries wallets have the concept of Agent/Controller where the Agent is a cloud entity, and the controller can be a mobile/desktop/browser application. Our implementation will have the agent and the controller fused together and we will call this entity wallet. 
+Note: Aries wallets have the concept of Agent/Controller where the Agent is a standalone entity, and the controller can be a mobile/desktop/browser application that runs on top. Our implementation will have the agent and the controller fused together and we will call this entity wallet. 
 
 ## Layer 1: Utilities and Ledger Interface 
 
