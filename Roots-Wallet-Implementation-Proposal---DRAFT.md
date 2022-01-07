@@ -1,5 +1,3 @@
-# RootsWallet Implementation Proposal – DRAFT
-
 **Version History:**  
 
 | Version | Editor        | Changes       |
