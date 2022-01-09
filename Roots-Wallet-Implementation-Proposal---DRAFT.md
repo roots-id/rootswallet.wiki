@@ -1,42 +1,50 @@
 **Version History:**  
 
-| Version | Editor        | Changes       |
-|---------|---------------|---------------|
-|1.0      |Esteban Garcia | Initial Draft |
+| Version | Editor        | Changes                                        |
+|---------|---------------|------------------------------------------------|
+|1.0      |Esteban Garcia | Initial Draft                                  |
+|1.0.1    |Esteban Garcia | Added credential formats and other corrections |
 
-This is an implementation proposal for RootsWallet, inspired on the ToIP layer model and Aries Interoperability Profiles.  
-
-Note: Aries wallets have the concept of Agent/Controller where the Agent is a standalone entity, and the controller can be a mobile/desktop/browser application that runs on top. Our implementation will have the agent and the controller fused together and we will call this entity wallet. 
+This is an implementation proposal for RootsWallet, inspired on the ToIP layer model and Aries Interoperability Profiles. The objective of this document is to present the scope for RootsWallet first release.  
 
 ## Layer 1: Utilities and Ledger Interface 
 
-The lowest layer is about DIDs, DID methods, Credentials primitive operations and storage. The initial proposal is to use did:prism for credential related operations, interaction with the ledger, and did:peer to establish peer-to-peer wallet communication. 
+The lowest layer is about DIDs, DID methods, Credentials primitive operations and storage. The initial proposal is to use did:prism for credential related operations (interaction with the ledger) and did:peer to establish peer-to-peer wallet communication. 
 Under this assumption the following functionality must be developed:
 * **DID method operations for did prism:** Create, Update, Deactivate and Publish
 * **DID method operations for did peer:** Create, Update and Deactivate
 * **Credential operations (only for prism):** Isuue, Revoke and Verify
-* **Key management service (KMS):** Ideally all information stored in the wallet is encrypted at rest, some exceptions may apply when a value needs to be queried with a ‘like’ type of expression. KMS service will handle the encryption of wallet data before it is stored on the local database. The keys for the KMS service should be secured with biometric capabilities on the device.  
+* **Key management service (KMS):** Ideally all information stored in the wallet is encrypted at rest, some exceptions may apply when a value needs to be queried with a ‘like’ type of expression. KMS service will handle the private keys used for encryption of wallet data; Private keys should not be available to wallet code, the idea of the KMS is to manage the keys in a hardware component or software secure enclave, secured with biometric capabilities on the device.  
 
-* **Wallet data**: a wallet is a repository of identity related information; we have identified the following storage objects that need to be stored and managed by the wallet:
+* **Secure Storage**: a wallet is a repository of identity related information; we have identified the following storage objects that need to be stored and managed by the wallet:
   * **Credential:** Claims, proofs, and operation hashes
-  * **DID Data:** DID (URI), key paths, key pairs, and operation hashes
+  * **Operational data:** DID (URI), key paths, key pairs, and operation hashes
   * **Seed**
 
 ## Layer 2: DIDComm peer to peer Protocol
 
 The second layer is about wallet-to-wallet communication, here we only care about sending messages between wallets without worrying about the content. The target is to use DIDComm v2 for our implementation.  The goal for this layer is the implementation of the following protocols: 
 
-* **Out-of-band Protocol:** Is the protocol to initialize a secure communication connection. This is done by presenting an invitation (QR Code, url, or json file) that includes, in plain text, a public key and a service endpoint. The invitee can use the public key to send encrypted data to the inviter through the service endpoint. (https://github.com/hyperledger/aries-rfcs/tree/bed4989dd6517f7a9de3696800e57e4c6ef49231/features/0434-outofband) 
+* **Out-of-band Protocol:** Is the protocol to initialize a secure communication connection. This is done by presenting an invitation (QR Code, url, or json file) that includes, in plain text, a public key and a service endpoint. The invitee can use the public key to send encrypted data to the inviter through the service endpoint. ([see 0434-outofband](https://github.com/hyperledger/aries-rfcs/tree/bed4989dd6517f7a9de3696800e57e4c6ef49231/features/0434-outofband))
 
-* **DID Exchange Protocol:** this protocol is about establishing a pairwise connection between wallets. It happens after the out-of-band invitation has been accepted.  The outcome is an exchange of DIDs and DIDDocs between the parties that later can be used for async communication. (https://github.com/hyperledger/aries-rfcs/tree/b3a3942ef052039e73cd23d847f42947f8287da2/features/0023-did-exchange) 
+* **DID Exchange Protocol:** this protocol is about establishing a pairwise connection between wallets. It happens after the out-of-band invitation has been accepted.  The outcome is an exchange of DIDs and DIDDocs between the parties that later can be used for async communication. ([see 0023-did-exchange](https://github.com/hyperledger/aries-rfcs/tree/b3a3942ef052039e73cd23d847f42947f8287da2/features/0023-did-exchange)) 
 
-* **Storage**: Layer 2 creates a need to store more data, namely a directory of DID Connections and a Protocol State Machine. By the async nature and potentially long reply times of DIDComm we believe is better to handle the protocol states on a db.
+* **Secure Storage**: Layer 2 creates a need to store more data, namely a directory of DID Connections and a Protocol State Machine. By the async nature and potentially long reply times of DIDComm we believe is better to handle the protocol states on a db.
 
 ## Layer 3: Data Exchange Protocols
 
-This layer is about managing the negotiations required to perform higher level transactions. Here we deal with pre-defined protocols the participants need to follow to achieve a goal. Our target contemplates the implementation of:     
-* **Issue Credential Protocol** (https://github.com/hyperledger/aries-rfcs/tree/b3a3942ef052039e73cd23d847f42947f8287da2/features/0453-issue-credential-v2) 
-* **Present Proof Protocol** (https://github.com/hyperledger/aries-rfcs/tree/b3a3942ef052039e73cd23d847f42947f8287da2/features/0454-present-proof-v2) 
+This layer is about managing verifiable credential formants and handling the negotiations required to perform higher level transactions. Here we deal with pre-defined protocols the participants need to follow to achieve a goal. Our target contemplates the implementation of:     
+* **Issue Credential Protocol** ([see 0453-issue-credential-v2](https://github.com/hyperledger/aries-rfcs/tree/b3a3942ef052039e73cd23d847f42947f8287da2/features/0453-issue-credential-v2))
+* **Present Proof Protocol** ([see 0454-present-proof-v2](https://github.com/hyperledger/aries-rfcs/tree/b3a3942ef052039e73cd23d847f42947f8287da2/features/0454-present-proof-v2))
+
+Regarding the verifiable credential formats, we have identified the existence of the following ones:
+* **Indy AnonCreds**, supports ZKP, ZKP predicates, selective disclosure, ZKP revocation, but doesn’t meet W3C standard
+* **Json LD**, meets W3C standard, has two types of signatures:
+  * **LD Signatures:** The presentation discloses the complete credential, no selective disclosure, no ZKP.
+  * **BBS+:** Supports selective disclosure, there is not yet a ZKP revocation capability, ZKP predicates are theoretically possible
+* **Pain Json**, no support for ZKP neither selective disclosure. is the format currently used by Atala PRISM.
+
+For the first release we will implement plain Json. On future releases we will consider supporting additional formats.
 
 ## Layer 4: UI/UX
 
