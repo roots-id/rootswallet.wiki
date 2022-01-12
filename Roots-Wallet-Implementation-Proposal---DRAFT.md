@@ -2,8 +2,10 @@
 
 | Version | Editor        | Changes                                        |
 |---------|---------------|------------------------------------------------|
-|1.0      |Esteban Garcia | Initial Draft                                  |
-|1.0.1    |Esteban Garcia | Added credential formats and other corrections |
+|1.0      |[Essbante](https://github.com/Essbante) | Initial Draft                                  |
+|1.0.1    |[Essbante](https://github.com/Essbante) | Add credential formats and other corrections |
+|1.0.2    |[Essbante](https://github.com/Essbante) | Include [rodolfomiranda](https://github.com/rodolfomiranda) feedback:<br>- add resolve DID<br>- add transport layers and basic message protocol |
+
 
 This is an implementation proposal for RootsWallet, inspired on the ToIP layer model and Aries Interoperability Profiles. The objective of this document is to present the scope for RootsWallet first release.  
 
@@ -11,8 +13,8 @@ This is an implementation proposal for RootsWallet, inspired on the ToIP layer m
 
 The lowest layer is about DIDs, DID methods, Credentials primitive operations and storage. The initial proposal is to use did:prism for credential related operations (interaction with the ledger) and did:peer to establish peer-to-peer wallet communication. 
 Under this assumption the following functionality must be developed:
-* **DID method operations for did prism:** Create, Update, Deactivate and Publish
-* **DID method operations for did peer:** Create, Update and Deactivate
+* **DID method operations for did prism:** Create, Update, Resolve, Deactivate and Publish
+* **DID method operations for did peer:** Create, Update, Resolve, and Deactivate
 * **Credential operations (only for prism):** Isuue, Revoke and Verify
 * **Key management service (KMS):** Ideally all information stored in the wallet is encrypted at rest, some exceptions may apply when a value needs to be queried with a ‘like’ type of expression. KMS service will handle the private keys used for encryption of wallet data; Private keys should not be available to wallet code, the idea of the KMS is to manage the keys in a hardware component or software secure enclave, secured with biometric capabilities on the device.  
 
@@ -27,7 +29,13 @@ The second layer is about wallet-to-wallet communication, here we only care abou
 
 * **Out-of-band Protocol:** Is the protocol to initialize a secure communication connection. This is done by presenting an invitation (QR Code, url, or json file) that includes, in plain text, a public key and a service endpoint. The invitee can use the public key to send encrypted data to the inviter through the service endpoint. ([see 0434-outofband](https://github.com/hyperledger/aries-rfcs/tree/bed4989dd6517f7a9de3696800e57e4c6ef49231/features/0434-outofband))
 
+* **DIDComm Transports:** DIDComm Messaging is designed to be transport independent, the target for the implementation is http(s) and websocket transport methods. ([see 0025-didcomm-transports](https://github.com/hyperledger/aries-rfcs/tree/b3a3942ef052039e73cd23d847f42947f8287da2/features/0025-didcomm-transports))
+
+* **Route coordination**: To coordinate routing configuration when a mediator is needed. ([see 0211-route-coordination](https://github.com/hyperledger/aries-rfcs/tree/b3a3942ef052039e73cd23d847f42947f8287da2/features/0211-route-coordination))
+
 * **DID Exchange Protocol:** this protocol is about establishing a pairwise connection between wallets. It happens after the out-of-band invitation has been accepted.  The outcome is an exchange of DIDs and DIDDocs between the parties that later can be used for async communication. ([see 0023-did-exchange](https://github.com/hyperledger/aries-rfcs/tree/b3a3942ef052039e73cd23d847f42947f8287da2/features/0023-did-exchange)) 
+
+* **Basic message protocol:** Stateless basic messaging feature. ([see 0095-basic-message](https://github.com/hyperledger/aries-rfcs/tree/b3a3942ef052039e73cd23d847f42947f8287da2/features/0095-basic-message))
 
 * **Secure Storage**: Layer 2 creates a need to store more data, namely a directory of DID Connections and a Protocol State Machine. By the async nature and potentially long reply times of DIDComm we believe is better to handle the protocol states on a db.
 
