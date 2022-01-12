@@ -50,7 +50,7 @@ Regarding the verifiable credential formats, we have identified the existence of
 * **Json LD**, meets W3C standard, has two types of signatures:
   * **LD Signatures:** The presentation discloses the complete credential, no selective disclosure, no ZKP.
   * **BBS+:** Supports selective disclosure, there is not yet a ZKP revocation capability, ZKP predicates are theoretically possible
-* **Pain Json**, no support for ZKP neither selective disclosure. is the format currently used by Atala PRISM.
+* **Plain Json**, no support for ZKP neither selective disclosure. is the format currently used by Atala PRISM.
 
 For the first release we will implement plain Json. On future releases we will consider supporting additional formats.
 
