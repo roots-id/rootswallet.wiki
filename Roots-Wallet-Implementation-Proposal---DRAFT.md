@@ -15,7 +15,7 @@ The lowest layer is about DIDs, DID methods, Credentials primitive operations an
 Under this assumption the following functionality must be developed:
 * **DID method operations for did prism:** Create, Update, Resolve, Deactivate and Publish
 * **DID method operations for did peer:** Create, Update, Resolve, and Deactivate
-* **Credential operations (only for prism):** Isuue, Revoke and Verify
+* **Credential operations (only for prism):** Issue, Revoke and Verify
 * **Key management service (KMS):** Ideally all information stored in the wallet is encrypted at rest, some exceptions may apply when a value needs to be queried with a ‘like’ type of expression. KMS service will handle the private keys used for encryption of wallet data; Private keys should not be available to wallet code, the idea of the KMS is to manage the keys in a hardware component or software secure enclave, secured with biometric capabilities on the device.  
 
 * **Secure Storage**: a wallet is a repository of identity related information; we have identified the following storage objects that need to be stored and managed by the wallet:
