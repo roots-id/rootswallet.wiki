@@ -5,7 +5,7 @@
 |1.0      |[Essbante](https://github.com/Essbante) | Initial Draft                                  |
 |1.0.1    |[Essbante](https://github.com/Essbante) | Add credential formats and other corrections |
 |1.0.2    |[Essbante](https://github.com/Essbante) | Include [rodolfomiranda](https://github.com/rodolfomiranda) feedback:<br>- add resolve DID<br>- add transport layers and basic message protocol |
-
+|1.0.3    |[Essbante](https://github.com/Essbante) | - Spell corrections<br>- Add back an unintentional deleted paragraph<br>- remove draft status |
 
 This is an implementation proposal for RootsWallet, inspired on the ToIP layer model and Aries Interoperability Profiles. The objective of this document is to present the scope for RootsWallet first release.  
 
@@ -22,6 +22,8 @@ Under this assumption the following functionality must be developed:
   * **Credential:** Claims, proofs, and operation hashes
   * **Operational data:** DID (URI), key paths, key pairs, and operation hashes
   * **Seed**
+
+Note: Aries wallets have the concept of Agent/Controller where the Agent is a standalone entity, and the controller can be a mobile/desktop/browser application that runs on top. Our implementation will have the agent and the controller fused together and we will call this entity wallet. 
 
 ## Layer 2: DIDComm peer to peer Protocol
 
