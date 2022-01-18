@@ -1,4 +1,4 @@
-## Links
+# Links
 * Catalyst Fund 7 Proposal: https://cardano.ideascale.com/a/dtd/Open-Source-Credential-Wallet/382078-48088
 * Catalyst Fund 7 Introductory Video: https://youtu.be/G5uIaQM33So
 * Slides: https://docs.google.com/presentation/d/137JzuoZjfPikXa2fRSk-uAXhz1zAZFpqprNwYalEly0/edit?usp=sharing
