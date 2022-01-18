@@ -4,9 +4,6 @@
 * Slides: https://docs.google.com/presentation/d/137JzuoZjfPikXa2fRSk-uAXhz1zAZFpqprNwYalEly0/edit?usp=sharing
 * Discord: Our discord is currently invite only.  Message MeGrimLance#9814 to request access.
 
-## Designs
-<img src="https://docs.google.com/drawings/d/e/2PACX-1vRv6rzqAKEkb_U6aNoou9d2dWcumgADqbz23kCCATHiDjTCZumRd38uzN7QALVeahEMPiRLOwfmU-Pc/pub?w=480&amp;h=360">
-
 # Recent Activities
 20220105 - Our Github goes live today under the Apache 2.0 license.
 
