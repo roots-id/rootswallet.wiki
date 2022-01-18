@@ -5,6 +5,8 @@
 * Discord: Our discord is currently invite only.  Message MeGrimLance#9814 to request access.
 
 # Recent Activities
+20220112 - Esteban briefed us on a strong implementation starting point https://github.com/roots-id/rootswallet/wiki/Implementation-Proposal
+
 20220105 - Our Github goes live today under the Apache 2.0 license.
 
 20211215 - The rootsWallet team met with our Atala Prism Pioneer Program mentors today.  It was a great conversation with some important ideas about how to remain agile, simple, fast in the development of our wallet and what to focus on for our MVP implementation.  We continue to review front-end tech like KMM, ReactNative, and more.  And we are learning a ton from the work done by the Indy/Aires folks. We discussed interoperability and agreed that we will design towards it but will focus on it in future iterations beyond Fund 7.
