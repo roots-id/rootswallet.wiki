@@ -7,7 +7,7 @@
 |1.0.2    |[Essbante](https://github.com/Essbante) | Include [rodolfomiranda](https://github.com/rodolfomiranda) feedback:<br>- add resolve DID<br>- add transport layers and basic message protocol |
 |1.0.3    |[Essbante](https://github.com/Essbante) | - Spell corrections<br>- Add back an unintentional deleted paragraph<br>- remove draft status |
 
-This is an implementation proposal for RootsWallet, inspired on the [ToIP layer model](https://trustoverip.org/toip-model/) and Aries Interoperability Profiles. The objective of this document is to present the scope for RootsWallet first release.  
+This is an implementation proposal for RootsWallet, inspired on the [ToIP layer model](https://trustoverip.org/toip-model/) and [Aries Interoperability Profiles](https://github.com/hyperledger/aries-rfcs/blob/main/concepts/0302-aries-interop-profile/README.md). The objective of this document is to present the scope for RootsWallet first release.  
 
 ## Layer 1: Utilities and Ledger Interface 
 
