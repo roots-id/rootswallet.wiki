@@ -1,13 +1,5 @@
-**Version History:**  
+This is the implementation scope for RootsWallet, inspired on the layered [Trust over IP model](https://trustoverip.org/toip-model/) and [Aries Interoperability Profiles](https://github.com/hyperledger/aries-rfcs/blob/main/concepts/0302-aries-interop-profile/README.md). The objective of this document is to present the scope for RootsWallet first release following the layers defined in the technology side of the dual stack ToIP model:
 
-| Version | Editor        | Changes                                        |
-|---------|---------------|------------------------------------------------|
-|1.0      |[Essbante](https://github.com/Essbante) | Initial Draft                                  |
-|1.0.1    |[Essbante](https://github.com/Essbante) | Add credential formats and other corrections |
-|1.0.2    |[Essbante](https://github.com/Essbante) | Include [rodolfomiranda](https://github.com/rodolfomiranda) feedback:<br>- add resolve DID<br>- add transport layers and basic message protocol |
-|1.0.3    |[Essbante](https://github.com/Essbante) | - Spell corrections<br>- Add back an unintentional deleted paragraph<br>- remove draft status |
-
-This is an implementation proposal for RootsWallet, inspired on the layered [Trust over IP model](https://trustoverip.org/toip-model/) and [Aries Interoperability Profiles](https://github.com/hyperledger/aries-rfcs/blob/main/concepts/0302-aries-interop-profile/README.md). The objective of this document is to present the scope for RootsWallet first release following the layers defined in the technology side of the dual stack ToIP model:
 ![](https://github.com/trustoverip/SC/blob/81396b5604b0d93754cfbfaccb531d9f0ab6c4b7/presentations/stack-diagrams/images/Trust%20over%20IP%20Stack%20-%20Diagrams.010.png)
 ## Layer 1: Utilities and Ledger Interface 
 
