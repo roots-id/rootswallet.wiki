@@ -11,3 +11,6 @@
 ## DID Auth
 * [Click to open raw DID Auth mind map](https://docs.google.com/drawings/d/e/2PACX-1vQjF00qOi-cCfFsSNNqxielAHQuJEHdgesau6lIKSApQ5pz7Pak4uYWUG-SqmQKbFVOc828aVW6hRuT/pub?w=2046&h=1196)
 <img src="https://docs.google.com/drawings/d/e/2PACX-1vQjF00qOi-cCfFsSNNqxielAHQuJEHdgesau6lIKSApQ5pz7Pak4uYWUG-SqmQKbFVOc828aVW6hRuT/pub?w=2046&h=1196">
+
+## DIF Project Manager Topics
+* [DIF Project Manager Topics MM](https://whimsical.com/dif-product-manager-topics-GTPeiBy3qQ7DBNTSqDZiZ5)
