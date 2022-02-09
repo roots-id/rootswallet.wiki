@@ -17,7 +17,8 @@
 <img src="https://docs.google.com/drawings/d/e/2PACX-1vQjF00qOi-cCfFsSNNqxielAHQuJEHdgesau6lIKSApQ5pz7Pak4uYWUG-SqmQKbFVOc828aVW6hRuT/pub?w=1292&h=683">
 
 ## LIBP2P Connections
-* [Click to open raw LIBP2P Connection mind map](https://docs.google.com/drawings/d/e/2PACX-1vTDGUk6GIVS2ZIwHsLc2GRtb11Zwd-rDKI3RFrk8pp0xYbwrFPZKnBPHFoVuAutc6xp-W0VL90jGjzx/pub?w=646&h=342)
+* [Click to open raw LIBP2P Connection mind map](https://docs.google.com/drawings/d/e/2PACX-1vTDGUk6GIVS2ZIwHsLc2GRtb11Zwd-rDKI3RFrk8pp0xYbwrFPZKnBPHFoVuAutc6xp-W0VL90jGjzx/pub?w=1292&h=684)
+<img src="https://docs.google.com/drawings/d/e/2PACX-1vTDGUk6GIVS2ZIwHsLc2GRtb11Zwd-rDKI3RFrk8pp0xYbwrFPZKnBPHFoVuAutc6xp-W0VL90jGjzx/pub?w=646&h=342">
 
 ## DIF Project Manager Topics
 * [DIF Project Manager Topics MM](https://whimsical.com/dif-product-manager-topics-GTPeiBy3qQ7DBNTSqDZiZ5)
