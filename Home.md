@@ -5,6 +5,8 @@
 * Discord: Our discord is currently invite only.  Message MeGrimLance#9814 to request access.
 
 # Recent Activities
+20220213 - Our RootsWallet proposal (Open Source Credential Wallet) has been awarded Catalyst funding!
+
 20220112 - Esteban briefed us on a strong implementation starting point https://github.com/roots-id/rootswallet/wiki/Implementation-Proposal
 
 20220105 - Our Github goes live today under the Apache 2.0 license.
