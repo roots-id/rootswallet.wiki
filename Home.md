@@ -7,7 +7,11 @@
 * Discord: Our discord is currently invite only.  Message MeGrimLance#9814 to request access.
 
 # Recent Activities
-20220323 - The team has transitioned from Fund 8 proposal writing (see link above) to writing code.  Currently Butch is working in the RootsWallet repo on front-end enhancements.  Esteban has finished his first release of WAL-CLI which will be a core part of our wallet ecosystem, providing the institutional organization wallet.  Rodo has started work on the DIDComm communication part of RootsWallet.  He and I are participating in the DIDComm User Group to produce 'Hello World' documentation that will be a strong guide for what he is implementing.  Lance (me) has been producing a RootsChat prototype in order to explore our ideas around the social user interface RootsWallet will use.  This work will tie into the storage prototyping that Lance has worked in.  It will also help us integrate many of the WAL-CLI functionality that is needer for the Holder (RootsWallet).
+20220323 - The team has transitioned from Fund 8 proposal writing (see link above) to writing code for our Fund 7 proposal (see link above).
+* Currently Butch is working in the RootsWallet repo on front-end enhancements.
+* Esteban has finished his first release of WAL-CLI which will be a core part of our wallet ecosystem, providing the institutional organization wallet.
+* Rodo has started work on the DIDComm communication part of RootsWallet.  He and I are participating in the DIDComm User Group to produce 'Hello World' documentation that will be a strong guide for what he is implementing.
+* Lance (me) has been producing a RootsChat prototype in order to explore our ideas around the social user interface RootsWallet will use.  This work will tie into the storage prototyping that Lance has worked on.  It will also help us integrate many of the WAL-CLI functionality that is needer for RootsWallet.
 
 20220213 - Our RootsWallet proposal (Open Source Credential Wallet) has been awarded Catalyst funding!
 
