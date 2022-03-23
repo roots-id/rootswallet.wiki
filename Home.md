@@ -1,11 +1,14 @@
 # Our Links
 * https://www.rootswallet.com
-* Catalyst Fund 7 Proposal: https://cardano.ideascale.com/a/dtd/Open-Source-Credential-Wallet/382078-48088
+* Catalyst Fund 8 proposals: https://www.rootsid.com/proposals
+* Catalyst Fund 7 proposal: https://cardano.ideascale.com/a/dtd/Open-Source-Credential-Wallet/382078-48088
 * Catalyst Fund 7 Introductory Video: https://youtu.be/G5uIaQM33So
 * Slides: https://docs.google.com/presentation/d/137JzuoZjfPikXa2fRSk-uAXhz1zAZFpqprNwYalEly0/edit?usp=sharing
 * Discord: Our discord is currently invite only.  Message MeGrimLance#9814 to request access.
 
 # Recent Activities
+20220323 - The team has transitioned from Fund 8 proposal writing (see link above) to writing code.  Currently Butch is working in the RootsWallet repo on front-end enhancements.  Esteban has finished his first release of WAL-CLI which will be a core part of our wallet ecosystem, providing the institutional organization wallet.  Rodo has started work on the DIDComm communication part of RootsWallet.  He and I are participating in the DIDComm User Group to produce 'Hello World' documentation that will be a strong guide for what he is implementing.  Lance (me) has been producing a RootsChat prototype in order to explore our ideas around the social user interface RootsWallet will use.  This work will tie into the storage prototyping that Lance has worked in.  It will also help us integrate many of the WAL-CLI functionality that is needer for the Holder (RootsWallet).
+
 20220213 - Our RootsWallet proposal (Open Source Credential Wallet) has been awarded Catalyst funding!
 
 20220112 - Esteban briefed us on a strong implementation starting point https://github.com/roots-id/rootswallet/wiki/Implementation-Proposal
