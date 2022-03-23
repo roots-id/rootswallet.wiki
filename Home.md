@@ -9,7 +9,7 @@
 # Recent Activities
 20220323 - The team has transitioned from Fund 8 proposal writing (see link above) to writing code for our Fund 7 proposal (see link above).
 * Currently Butch is working in the RootsWallet repo on front-end enhancements.
-* Esteban has finished his first release of WAL-CLI which will be a core part of our wallet ecosystem, providing the institutional organization wallet.  Many parts of this functionality will be used in RootsWallet.
+* Esteban has finished his first release of WAL-CLI which will be a core part of our wallet ecosystem, providing institution organization-base wallet.  Many parts of this functionality will be used in RootsWallet.
 * Rodo has started work on the DIDComm communication part of RootsWallet.  He and I are participating in the DIDComm User Group to produce 'Hello World' documentation that will be a strong guide for what he is implementing.
 * Lance (me) has been producing a RootsChat prototype in order to explore our ideas around the social user interface RootsWallet will use.  This work will tie into the storage prototyping that Lance has worked on.  It will also help us integrate many of the WAL-CLI functionality that is needed for RootsWallet.
 
