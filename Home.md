@@ -7,7 +7,7 @@
 * Discord: Our discord is currently invite only.  Message MeGrimLance#9814 to request access.
 
 # Recent Activities
-20220419 - We received great feedback from the Catalyst Community Advisors who rated ALL of proposals in the top 90% of proposals!!!
+20220419 - Congrats to all the RootsID devs who received great feedback from the Catalyst Community Advisors who rated ALL of proposals in the top 90% of proposals!!!
 
 F8: Self-Sovereign Identity:
 * [Cardano SSI standards contributors](https://cardano.ideascale.com/c/idea/396573) = **4.83 stars**
