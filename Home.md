@@ -8,6 +8,7 @@
 
 # Recent Activities
 20220419 - We received great feedback from our community advisors who rated ALL of proposals in the top 90% of proposals!!!
+
 20220419 - The team has been working on several parts of RootsWallet and are approaching a significant integration step that will begin to bring the alpha release together.
 * Butch is working on the paged view of RootsWallet which will give users a traditional simple view into their Credentials.
 * Esteban has continued to advance the API that we use (see wal-lib in our repos) providing a consistent api/model as well as several new features including the URL for Prism/Cardano blockchain operations.
