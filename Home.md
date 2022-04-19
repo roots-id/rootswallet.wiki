@@ -7,6 +7,11 @@
 * Discord: Our discord is currently invite only.  Message MeGrimLance#9814 to request access.
 
 # Recent Activities
+20220419 - The team has been working on several parts of RootsWallet and are approaching a significant integration step that will begin to bring the alpha release together.
+* Butch is working on the paged view of RootsWallet which will give users a traditional simple view into their Credentials.
+* Esteban has continued to advance the API that we use (see wal-lib in our repos) providing a consistent api/model as well as several new features including the URL for Prism/Cardano blockchain operations.
+* Rodo has brought significant advancements in DIDComm v2 and Peer-Did communication, that will allow us to do our first inter-wallet comms.
+* Lance has been advancing the controllers/orchestration for the UI in preparation for integrating with Butch's pages, as well as advancing the RootsChat view that aids in demonstration scenarios.
 20220323 - The team has transitioned from Fund 8 proposal writing (see link above) to writing code for our Fund 7 proposal (see link above).
 * Currently Butch is working in the RootsWallet repo on front-end enhancements.
 * Esteban has finished his first release of WAL-CLI which will be a core part of our wallet ecosystem, providing institution organization-base wallet.  Many parts of this functionality will be used in RootsWallet.
