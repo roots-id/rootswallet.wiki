@@ -7,7 +7,20 @@
 * Discord: Our discord is currently invite only.  Message MeGrimLance#9814 to request access.
 
 # Recent Activities
-20220419 - We received great feedback from our community advisors who rated ALL of proposals in the top 90% of proposals!!!
+20220419 - We received great feedback from the Catalyst Community Advisors who rated ALL of proposals in the top 90% of proposals!!!
+
+F8: Self-Sovereign Identity:
+* [Cardano SSI standards contributors](https://cardano.ideascale.com/c/idea/396573) = **4.83 stars**
+* [WAL-CLI Communication](https://cardano.ideascale.com/c/idea/397184) = **5 stars**
+* [RootsWallet - Support for sidetree](https://cardano.ideascale.com/c/idea/399112) = **4.87 stars**
+* [DIDComm v2 Mediator](https://cardano.ideascale.com/c/idea/398763) = **5 stars**
+
+F8: Accelerate Decentralized Identity
+* [RootsWallet - Presentation Exchange](https://cardano.ideascale.com/c/idea/396578) = **4.87 stars**
+* [WAL-CLI Presentation Exchange](https://cardano.ideascale.com/c/idea/397182) = **4.73 stars**
+* [Universal Resolver for did:prism](https://cardano.ideascale.com/c/idea/398764) = **5 stars**
+* [RootsWallet beta - Backup/Recovery](https://cardano.ideascale.com/c/idea/396588) = **4.78 stars**
+* [RootsWallet beta - Social UX](https://cardano.ideascale.com/c/idea/396593) = **4.89 stars**
 
 20220419 - The team has been working on several parts of RootsWallet and are approaching a significant integration step that will begin to bring the alpha release together.
 * Butch is working on the paged view of RootsWallet which will give users a traditional simple view into their Credentials.
