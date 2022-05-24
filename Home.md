@@ -7,6 +7,8 @@
 * Discord: Our discord is currently invite only.  Message MeGrimLance#9814 to request access.
 
 # Recent Activities
+20220523 - Our Catalyst Fund 7 development is complete!  We implemented WAY more than we promised and we are so excited for the future as 6 of the 9 proposals we submitted in Catalyst Fund 8 got funded.  We have already begun that fund 8 work and can't wait to begin engaging with the community as the use/download WAL-CLI, RootsWallet, and the rest of our ecosystem projects. 
+
 20220419 - Congrats to all the RootsID devs who received great feedback from the Catalyst Community Advisors who rated ALL of our proposals in the top 90%!!!
 
 F8: Self-Sovereign Identity:
