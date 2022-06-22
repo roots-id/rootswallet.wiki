@@ -1,4 +1,5 @@
 # Our Links
+* https://www.rootsid.com
 * https://www.rootswallet.com
 * Catalyst Fund 8 proposals: https://www.rootsid.com/proposals
 * Catalyst Fund 7 proposal: https://cardano.ideascale.com/a/dtd/Open-Source-Credential-Wallet/382078-48088
@@ -7,6 +8,10 @@
 * Discord: Our discord is currently invite only.  Message MeGrimLance#9814 to request access.
 
 # Recent Activities
+20220622 - RootsWallet Alpha version 1 is ready and much alpha testing has commenced!  We'll be tagging the release in the next day or so and our alpha testers on Android will be able to use the alpha release from the Google Play Store (we are being verified).
+Beta version development has already begun and Rodolfo has already begun testing ping messages for OOB and mediator communications.  Lance is working with Aries Bifold to learn from their backup/recovery mechanism so that RootsWallet follows the best practices.
+WAL-CLI and WAL-LIB are going through many changes to improve the data model, interfaces, and API... look for the 2.0.0 release coming soon!
+
 20220523 - Our Catalyst Fund 7 development is complete!  We implemented WAY more than we promised and we are so excited for the future as 6 of the 9 proposals we submitted in Catalyst Fund 8 got funded.  We have already begun that fund 8 work and can't wait to begin engaging with the community as the use/download WAL-CLI, RootsWallet, and the rest of our ecosystem projects. 
 
 20220419 - Congrats to all the RootsID devs who received great feedback from the Catalyst Community Advisors who rated ALL of our proposals in the top 90%!!!
