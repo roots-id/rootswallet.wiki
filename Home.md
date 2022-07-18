@@ -1,13 +1,12 @@
 # Our Links
 * https://www.rootsid.com
 * https://www.rootswallet.com
-* Catalyst Fund 8 proposals: https://www.rootsid.com/proposals
-* Catalyst Fund 7 proposal: https://cardano.ideascale.com/a/dtd/Open-Source-Credential-Wallet/382078-48088
-* Catalyst Fund 7 Introductory Video: https://youtu.be/G5uIaQM33So
-* Slides: https://docs.google.com/presentation/d/137JzuoZjfPikXa2fRSk-uAXhz1zAZFpqprNwYalEly0/edit?usp=sharing
-* Discord: Our discord is currently invite only.  Message MeGrimLance#9814 to request access.
+* Catalyst Fund 8 and 9 proposals: https://www.rootsid.com/proposals
+* [RootsID discord](https://www.google.com/url?q=https%3A%2F%2Fdiscord.gg%2FZnhUhK4azy&sa=D&sntz=1&usg=AOvVaw1qHz-uYhIgkYfw_D1jhUXS)
 
 # Recent Activities
+20220718 - RootsWallet beta development is underway.  We have begun to integrate the Aries Framework Javascript project in order to leverage their superior design and SSI features.  That includes the framework for exporting/importing the wallet storage.  We have included the libs and was able to run a simple AFJ unit test that does a migration that does an export/backup and then alters the storage. Our next steps will be to adapt the RootsWallet storage objects to the interfaces expected in AFJ so that we can continue to adopt all of these excellent open source features.
+
 20220622 - RootsWallet Alpha version 1 is ready and much alpha testing has commenced!  We'll be tagging the release in the next day or so and our alpha testers on Android will be able to use the alpha release from the Google Play Store (we are being verified).
 Beta version development has already begun and Rodolfo has already begun testing ping messages for OOB and mediator communications.  Lance is working with Aries Bifold to learn from their backup/recovery mechanism so that RootsWallet follows the best practices.
 WAL-CLI and WAL-LIB are going through many changes to improve the data model, interfaces, and API... look for the 2.0.0 release coming soon!
