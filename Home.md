@@ -5,6 +5,8 @@
 * [RootsID discord](https://www.google.com/url?q=https%3A%2F%2Fdiscord.gg%2FZnhUhK4azy&sa=D&sntz=1&usg=AOvVaw1qHz-uYhIgkYfw_D1jhUXS)
 
 # Recent Activities
+20220817 - RootsWallet beta development has been going well.  We have wrapped up development of the initial backup and restore feature.  It produces a zip file that the user can export to Google Drive, other favorite cloud storage, like IPFS.
+
 20220718 - RootsWallet beta development is underway.  We have begun to integrate the Aries Framework Javascript project in order to leverage their superior design and SSI features.  That includes the framework for exporting/importing the wallet storage.  We have included the libs and was able to run a simple AFJ unit test that does a migration that does an export/backup and then alters the storage. Our next steps will be to adapt the RootsWallet storage objects to the interfaces expected in AFJ so that we can continue to adopt all of these excellent open source features.
 
 20220622 - RootsWallet Alpha version 1 is ready and much alpha testing has commenced!  We'll be tagging the release in the next day or so and our alpha testers on Android will be able to use the alpha release from the Google Play Store (we are being verified).
